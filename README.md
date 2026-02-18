@@ -1,2 +1,11 @@
-# GAIA
-General AI agent that can do different tasks and have various tools.
+# General AI Agent
+Ask a question and it will provide you an answer using these tools:
+- Wikipedia search
+- advanced web search (Tavily)
+- ArXiv lookup
+- code interpreter
+- spreadsheet inspector
+- Whisper-based audio/YouTube video transcription
+- file reader
+
+Qwen3 model is used with thinking mode on. You can use any LLM you want.
